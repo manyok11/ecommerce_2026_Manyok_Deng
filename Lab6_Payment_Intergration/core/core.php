@@ -1,5 +1,5 @@
 <?php
-// core.php - included on every page of the application
+
 // Handles: output buffering, session setup, security headers,
 // BASE_URL, error logging, and all shared helper functions.
 
@@ -85,7 +85,7 @@ function redirect($url) {
 }
 
 function get_ip() {
-    // Use REMOTE_ADDR only — avoids proxy IP inconsistency on servers
+  
     // where X-Forwarded-For changes between requests (e.g. school servers
     // behind a load balancer), which would break cart lookups.
     return $_SERVER['REMOTE_ADDR'] ?? '0.0.0.0';
