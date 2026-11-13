@@ -1,0 +1,4 @@
+# Shoppn Error Log
+[2026-11-12 17:32:30] [IP:::1] Order completed successfully {"order_id":2,"reference":"PAY-249711087","customer_id":1,"amount":500}
+[2026-11-12 17:51:12] [IP:::1] Order completed successfully {"order_id":3,"reference":"PAY-759824636","customer_id":2,"amount":500}
+[2026-11-12 18:02:41] [IP:::1] Order completed successfully {"order_id":4,"reference":"PAY-121679020","customer_id":2,"amount":770}
