@@ -1,0 +1,11 @@
+AFRIX administrator login (keep private - never commit, share or upload this file)
+
+Sign-in page: /login.php on your site (locally: http://localhost:8081/login.php)
+Email:    nyokalpha2@gmail.com
+Password: GN5xtswNWX+!EK@jJu!B
+
+First sign-in asks you to set up two-step verification with an authenticator app
+(Google Authenticator, Microsoft Authenticator or similar): in the app choose Add > Enter a setup key,
+type the key shown on the page, then enter the 6-digit code the app shows.
+After that, each staff sign-in asks for the current 6-digit code from the app.
+Delete this file once the password is saved in a password manager.

@@ -1,0 +1,7 @@
+AFRIX local TEST customer login (development copy only)
+
+Sign-in page: http://localhost:8081/login.php
+Email:    guest.test@example.com
+Password: granite-cedar-mango-copper-7429
+
+Linked to the earlier test guest order. Delete this account from Admin > Users when you no longer need it.
