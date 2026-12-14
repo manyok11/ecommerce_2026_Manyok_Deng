@@ -1,0 +1,46 @@
+.stars{color:#E0A526;letter-spacing:.08em;font-size:1rem;white-space:nowrap}
+.gallery{display:grid;gap:.6rem}
+.gallery .big{margin:0}
+.thumbs{display:flex;gap:.5rem;flex-wrap:wrap}
+.thumbs button{border:2px solid transparent;padding:0;border-radius:10px;overflow:hidden;background:var(--sage);cursor:pointer;width:72px;height:56px;transition:border-color .18s,transform .18s}
+.thumbs button:hover{transform:translateY(-2px)}.thumbs button.on{border-color:var(--emerald)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.review{padding:1rem 0;border-bottom:1px solid var(--border)}.review:last-child{border-bottom:0}
+.review h4{margin:.2rem 0}.review .reply{margin-top:.5rem;padding:.6rem .8rem;background:var(--sage);border-radius:10px;font-size:.92rem}
+.rating-input{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:.15rem}
+.rating-input input{position:absolute;opacity:0;width:1px;height:1px}
+.rating-input label{font-size:1.9rem;line-height:1;color:#c9d2ca;cursor:pointer;margin:0;transition:color .15s,transform .15s}
+.rating-input label:hover,.rating-input label:hover~label,.rating-input input:checked~label{color:#E0A526}
+.rating-input label:hover{transform:scale(1.12)}
+.rating-input input:focus-visible+label{outline:3px solid var(--gold);border-radius:6px}
+.code-row{display:flex;gap:.5rem}.code-row input{text-transform:uppercase}
+.discount-line{color:#0d6a45}
+.img-admin{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:.8rem}
+.img-admin figure{margin:0;width:120px;font-size:.78rem}.img-admin img{width:120px;height:90px;object-fit:cover;border-radius:10px;margin-bottom:.3rem}
+.img-admin label{display:flex;gap:.3rem;align-items:center;font-weight:500;margin:0}
+
+/* ---------- Toast notifications ---------- */
+.toasts{position:fixed;top:5.4rem;right:1.25rem;z-index:200;display:flex;flex-direction:column;gap:.6rem;width:min(380px,calc(100vw - 2rem));pointer-events:none}
+.toast{--toast-c:var(--emerald);position:relative;display:flex;align-items:flex-start;gap:.75rem;padding:.9rem 2.4rem .95rem .9rem;border-radius:16px;overflow:hidden;pointer-events:auto;
+  background:rgba(255,255,255,.86);backdrop-filter:saturate(170%) blur(16px);-webkit-backdrop-filter:saturate(170%) blur(16px);
+  border:1px solid rgba(255,255,255,.7);box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 18px 40px rgba(10,23,18,.18),0 2px 6px rgba(10,23,18,.06);
+  animation:toast-in .38s cubic-bezier(.22,1,.36,1) both}
+.toast-error{--toast-c:var(--danger)}.toast-info{--toast-c:#2F6FA8}.toast-warn{--toast-c:var(--warn)}
+.toast-ico{display:grid;place-items:center;width:32px;height:32px;flex:none;border-radius:10px;background:color-mix(in srgb,var(--toast-c) 13%,transparent);color:var(--toast-c)}
+.toast-ico .icon{width:18px;height:18px;stroke-width:2.2}
+.toast-body{display:flex;flex-direction:column;gap:.1rem;min-width:0;font-size:.88rem;line-height:1.45;color:var(--muted)}
+.toast-body strong{color:var(--forest);font-size:.9rem}
+.toast-link{margin-top:.25rem;font-weight:600;color:var(--toast-c)}
+.toast-x{position:absolute;top:.45rem;right:.45rem;width:30px;height:30px;display:grid;place-items:center;border:0;border-radius:8px;background:transparent;color:var(--muted);font-size:1.25rem;line-height:1;cursor:pointer}
+.toast-x:hover{background:rgba(15,46,38,.07);color:var(--forest)}
+.toast-bar{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--toast-c);opacity:.55;transform-origin:left;animation:toast-bar var(--toast-ms,6000ms) linear forwards}
+.toast.is-paused .toast-bar{animation-play-state:paused}
+.toast.is-leaving{animation:toast-out .3s ease forwards}
+@keyframes toast-in{from{opacity:0;transform:translateX(24px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes toast-out{to{opacity:0;transform:translateX(24px)}}
+@keyframes toast-bar{to{transform:scaleX(0)}}
+@media (max-width:560px){.toasts{top:auto;bottom:1rem;right:50%;transform:translateX(50%)}}
+.btn.is-busy{position:relative;color:transparent!important;pointer-events:none}
+.btn.is-busy::after{content:"";position:absolute;width:16px;height:16px;border-radius:50%;border:2px solid currentColor;border-color:rgba(255,255,255,.9) rgba(255,255,255,.9) transparent transparent;animation:btn-spin .7s linear infinite}
+.btn-ghost.is-busy::after,.btn-outline.is-busy::after{border-color:var(--forest) var(--forest) transparent transparent}
+@keyframes btn-spin{to{rotate:360deg}}

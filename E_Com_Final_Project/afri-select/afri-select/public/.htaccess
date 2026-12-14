@@ -1,0 +1,12 @@
+Options -Indexes
+DirectoryIndex index.php
+
+# Block direct access to any .php files that should never be called by a browser
+<Files "setup.php">
+    # Remove this block after setup is complete (or just delete the file)
+</Files>
+
+# Prevent access to hidden files
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>

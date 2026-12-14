@@ -1,0 +1,9 @@
+AFRIX local TEST admin login (development copy only - never use on a live site)
+
+Sign-in page: http://localhost:8081/login.php
+Email:    manyokg8@gmail.com
+Password: lantern-falcon-pepper-harbor-4595
+
+First sign-in asks you to set up two-step verification with an authenticator app
+(Google Authenticator, Microsoft Authenticator or similar). Save the recovery codes it shows.
+Delete this file once you have saved the password somewhere safe.

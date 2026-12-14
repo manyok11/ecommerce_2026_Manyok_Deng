@@ -1,0 +1,15 @@
+# Secrets and machine-specific settings: never commit or upload
+app/config.php
+storage/ADMIN_TEST_LOGIN.txt
+storage/CUSTOMER_TEST_LOGIN.txt
+storage/*.txt
+storage/mfa.key
+storage/logs/
+storage/notifications.log.php
+storage/product-images/
+public/uploads/products/
+# OS / editor noise
+.DS_Store
+*.swp
+.idea/
+.vscode/
